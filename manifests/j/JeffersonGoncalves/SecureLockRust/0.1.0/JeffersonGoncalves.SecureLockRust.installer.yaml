@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JeffersonGoncalves.SecureLockRust
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: secure-lock.exe
+  PortableCommandAlias: secure-lock
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jeffersongoncalves/secure-lock-rust/releases/download/0.1.0/secure-lock-rust-0.1.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: A57B5AAF8F30138C239D0C5910E1F138FECAD638DA1DBC0745B02C9158B263DE
+- Architecture: arm64
+  InstallerUrl: https://github.com/jeffersongoncalves/secure-lock-rust/releases/download/0.1.0/secure-lock-rust-0.1.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: BF9AE84AD024DE6B6293ACF8922F30D69A089974AF79501D9AC5380E98493338
+ManifestType: installer
+ManifestVersion: 1.28.0
