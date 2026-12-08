@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JeffersonGoncalves.BbRust
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: bb.exe
+  PortableCommandAlias: bb
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jeffersongoncalves/bb-rust/releases/download/0.1.0/bb-rust-0.1.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 6F6B2CBF802C38CBADBE3D1FB611FF2CB95E02A4217AE6B8A624D9B2D600AA3E
+- Architecture: arm64
+  InstallerUrl: https://github.com/jeffersongoncalves/bb-rust/releases/download/0.1.0/bb-rust-0.1.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: C1E97C4402A7A4273852664026B8BAD7D26CF4D1775480742762A8859B0625FA
+ManifestType: installer
+ManifestVersion: 1.28.0
