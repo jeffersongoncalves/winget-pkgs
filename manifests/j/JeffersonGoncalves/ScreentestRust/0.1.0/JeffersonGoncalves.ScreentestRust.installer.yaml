@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JeffersonGoncalves.ScreentestRust
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: screentest.exe
+  PortableCommandAlias: screentest
+ReleaseDate: 2026-12-08
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: 4E61F8AB358D16B6812AE30AEC1271A9DD1C48F98D5BB9D3D7A688FA2D3C5225
+- Architecture: arm64
+  InstallerUrl: https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 524CD2D0B43E353C428825D81D458032E8F3ADB5F8940CDF7E42FAEF0B28391C
+ManifestType: installer
+ManifestVersion: 1.28.0
