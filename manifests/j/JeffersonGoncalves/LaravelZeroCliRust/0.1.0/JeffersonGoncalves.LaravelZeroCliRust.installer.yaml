@@ -12,8 +12,14 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.0/laravel-zero-cli-rust-0.1.0-x86_64-pc-windows-msvc.zip
   InstallerSha256: 4B7DDEB0D6265F72ADA8273FF402DD004BA1DA92D7DFB3FB3FBD822AE8385FED
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
 - Architecture: arm64
   InstallerUrl: https://github.com/jeffersongoncalves/laravel-zero-cli-rust/releases/download/0.1.0/laravel-zero-cli-rust-0.1.0-aarch64-pc-windows-msvc.zip
   InstallerSha256: 5FEDDC307344DB205C0717AB673E45C97691CD64722EFBA850C53C6250171D30
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
 ManifestType: installer
 ManifestVersion: 1.28.0
