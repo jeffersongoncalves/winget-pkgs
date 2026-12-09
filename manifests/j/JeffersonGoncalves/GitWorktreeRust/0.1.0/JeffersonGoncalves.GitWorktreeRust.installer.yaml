@@ -12,8 +12,14 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-x86_64-pc-windows-msvc.zip
   InstallerSha256: 4AEFF476B86E741867B27C37BA1C2AE1F5995087560F1AC96116FA05A73353D0
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
 - Architecture: arm64
   InstallerUrl: https://github.com/jeffersongoncalves/git-worktree-rust/releases/download/0.1.0/git-worktree-rust-0.1.0-aarch64-pc-windows-msvc.zip
   InstallerSha256: E11EDB08A6A3400CDD1CBBBE1AC4EE5C5ADDB246491C4B598A7E9BDA58CFFB3A
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
 ManifestType: installer
 ManifestVersion: 1.28.0
