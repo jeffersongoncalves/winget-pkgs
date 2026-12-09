@@ -12,8 +12,14 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/jeffersongoncalves/repos-rust/releases/download/0.1.0/repos-rust-0.1.0-x86_64-pc-windows-msvc.zip
   InstallerSha256: 90D1EF275CD52CF348532967B56097782ADA120AF517120A8FF8F162AC5F592C
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
 - Architecture: arm64
   InstallerUrl: https://github.com/jeffersongoncalves/repos-rust/releases/download/0.1.0/repos-rust-0.1.0-aarch64-pc-windows-msvc.zip
   InstallerSha256: D1DB6A387D9D5CB7BB0C50E41BEE1C6F42193F70541BB5A14A9F503C3A8695D0
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
 ManifestType: installer
 ManifestVersion: 1.28.0
