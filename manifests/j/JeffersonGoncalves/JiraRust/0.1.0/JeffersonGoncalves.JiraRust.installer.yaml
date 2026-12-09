@@ -12,8 +12,14 @@ Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/jeffersongoncalves/jira-rust/releases/download/0.1.0/jira-rust-0.1.0-x86_64-pc-windows-msvc.zip
   InstallerSha256: A9B5849DADF46C4E70AD6ADB682172D28241938F1EAD120A796EFFAF82D8D642
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
 - Architecture: arm64
   InstallerUrl: https://github.com/jeffersongoncalves/jira-rust/releases/download/0.1.0/jira-rust-0.1.0-aarch64-pc-windows-msvc.zip
   InstallerSha256: B80CB5D722BA6C27FB0E591BA906BFC4AB967DEE5F9833C7A66F831F9821A2E0
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
 ManifestType: installer
 ManifestVersion: 1.28.0
