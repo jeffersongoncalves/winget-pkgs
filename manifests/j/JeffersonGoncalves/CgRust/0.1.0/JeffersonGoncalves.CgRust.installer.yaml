@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: JeffersonGoncalves.CgRust
+PackageVersion: 0.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: cg.exe
+  PortableCommandAlias: cg
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jeffersongoncalves/cg-rust/releases/download/0.1.0/cg-rust-0.1.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: D8DF66C8B5AAE2A65CED8EEC5AA76D236987C93DC7908BB4DFAB3F0A25A2F44A
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+- Architecture: arm64
+  InstallerUrl: https://github.com/jeffersongoncalves/cg-rust/releases/download/0.1.0/cg-rust-0.1.0-aarch64-pc-windows-msvc.zip
+  InstallerSha256: 0F4F1B7FFEB0EDCDA02B2450261BFA4949B754A93BD975297E5D5ED07E037CEC
+  Dependencies:
+    PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.arm64
+ManifestType: installer
+ManifestVersion: 1.28.0
